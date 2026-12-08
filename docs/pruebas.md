@@ -3,6 +3,9 @@
 | :---: | :---: | :---: |
 | ![Lista](lista.png) | ![Formulario](formulario.png) | ![Detalle](detalle.png) |
 
+*(Nota: Estas capturas corresponden a la app en idioma Inglés y con el tema claro activado).*
+
+---
 
 ## Pruebas Realizadas
 
@@ -23,12 +26,12 @@
 ### Matriz de Configuraciones
 | Prueba de Configuración | Pasos Realizados | Resultado Esperado | Captura |
 | :--- | :--- | :--- | :---: |
-| **Rotación con formulario relleno** | Rellenar campos en el formulario y girar la pantalla a horizontal. | Conserva los datos introducidos sin borrar los campos. | *(captura_giro_form.png)* |
-| **Rotación con diálogo abierto** | Abrir el diálogo de confirmación de borrado y girar la pantalla. | El `AlertDialog` permanece visible y operativo. | *(captura_giro_dialogo.png)* |
-| **Modo Oscuro** | Activar el tema oscuro del sistema Android. | Aplica la paleta de `values-night` garantizando contraste. | *(captura_modo_oscuro.png)* |
-| **Idioma Inglés** | Cambiar el idioma del dispositivo a inglés. | Carga las cadenas traducidas desde `values-en/strings.xml`. | *(captura_ingles.png)* |
-| **Letra Grande** | Aumentar el tamaño de fuente del sistema al máximo. | Los textos se reescalan (en `sp`) sin solaparse ni cortarse. | *(captura_letra_grande.png)* |
-| **Cierre de proceso** | Minimizar la app y forzar su cierre en segundo plano. | La app reinicia limpiamente sin cierres inesperados. | *(captura_cierre_proceso.png)* |
+| **Rotación con formulario relleno** | Rellenar campos en el formulario y girar la pantalla a horizontal. | Conserva los datos introducidos sin borrar los campos. | ![Captura Rotación](rotado.jfif) |
+| **Rotación con diálogo abierto** | Abrir el diálogo de confirmación de borrado y girar la pantalla. | El `AlertDialog` permanece visible y operativo. | ![Captura Diálogo](desplegable.jfif) |
+| **Modo Oscuro** | Activar el tema oscuro del sistema Android. | Aplica la paleta de `values-night` garantizando contraste. | ![Captura Modo Oscuro](detalles.jfif) |
+| **Idioma Inglés** | Cambiar el idioma del dispositivo a inglés. | Carga las cadenas traducidas desde `values-en/strings.xml`. | ![Captura Inglés](lista.png) |
+| **Letra Grande** | Aumentar el tamaño de fuente del sistema al máximo. | Los textos se reescalan (en `sp`) sin solaparse ni cortarse. | *(Prueba realizada, sin captura específica en el repo)* |
+| **Cierre de proceso** | Minimizar la app y forzar su cierre en segundo plano. | La app reinicia limpiamente sin cierres inesperados. | *(Prueba realizada, sin captura específica en el repo)* |
 
 ---
 
