@@ -1,5 +1,6 @@
 package it.etg.pmpm.practicagundam
 
+import android.content.Intent
 import android.os.Bundle
 import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
@@ -40,6 +41,7 @@ class DetailsActivity : AppCompatActivity() {
             getString(if (gunpla.armado) R.string.armado else R.string.no_armado)
 
         binding.btBorrar.setOnClickListener { confirmarBorrado(gunpla) }
+        binding.btnVolver.setOnClickListener { volver() }
     }
 
 
@@ -54,5 +56,10 @@ class DetailsActivity : AppCompatActivity() {
             }
             .setNegativeButton(R.string.btnCancelar, null)
             .show()
+    }
+
+    private fun volver() {
+        val intent = Intent(this, ListActivity::class.java)
+        startActivity(intent)
     }
 }

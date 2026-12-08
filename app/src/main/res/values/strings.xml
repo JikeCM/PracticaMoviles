@@ -32,5 +32,6 @@
         <item>PG</item>
         <item>FM</item>
     </string-array>
+    <string name="btn_volver">Volver</string>
 
 </resources>
