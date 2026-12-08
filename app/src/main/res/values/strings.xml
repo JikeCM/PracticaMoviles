@@ -33,5 +33,6 @@
         <item>FM</item>
     </string-array>
     <string name="btn_volver">Volver</string>
+    <string name="error_obligatorio">Campo obligatorio</string>
 
 </resources>

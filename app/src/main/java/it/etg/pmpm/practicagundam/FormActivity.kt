@@ -9,10 +9,6 @@ import androidx.core.view.WindowInsetsCompat
 import it.etg.pmpm.practicagundam.databinding.ActivityFormBinding
 
 class FormActivity : AppCompatActivity() {
-
-    companion object {
-        const val error_obligatorio = "CAMPO OBLIGATORIO"
-    }
     private lateinit var binding: ActivityFormBinding
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -33,12 +29,12 @@ class FormActivity : AppCompatActivity() {
         val serie = binding.edSerie.text.toString().trim()
 
         if (modelo.isEmpty()) {
-            binding.edModelo.error = error_obligatorio
-            binding.edSerie.requestFocus()
+            binding.edModelo.error = getString(R.string.error_obligatorio)
+            binding.edModelo.requestFocus()
             return
         }
         if (serie.isEmpty()) {
-            binding.edModelo.error =  error_obligatorio
+            binding.edSerie.error =  getString(R.string.error_obligatorio)
             binding.edSerie.requestFocus()
             return
         }
