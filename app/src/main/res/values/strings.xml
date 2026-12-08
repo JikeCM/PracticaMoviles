@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">APPTEST</string>
+    <string name="app_name">Gunpla Collector</string>
     <string name="btnGuardar">Guardar</string>
     <string name="btnCancelar">Cancelar</string>
     <string name="edModelo">Modelo</string>
