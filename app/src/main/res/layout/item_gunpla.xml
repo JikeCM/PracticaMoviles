@@ -4,18 +4,19 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:layout_margin="8dp">
+
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:gravity="center_vertical"
         android:orientation="horizontal"
         android:padding="16dp">
+
         <ImageView
             android:id="@+id/imagen_portada"
             android:layout_width="48dp"
             android:layout_height="48dp"
             android:contentDescription="@null"
-
             app:tint="?attr/colorPrimary" />
 
         <LinearLayout
@@ -24,16 +25,19 @@
             android:layout_marginStart="16dp"
             android:layout_weight="1"
             android:orientation="vertical">
+
             <TextView
                 android:id="@+id/txModelo"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:textSize="18sp"
                 android:textStyle="bold" />
+
             <TextView
                 android:id="@+id/txSerie"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
                 android:textSize="14sp" />
         </LinearLayout>
     </LinearLayout>

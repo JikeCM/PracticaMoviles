@@ -1,7 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#E50012</color>
     <color name="red">#E50012</color>
+    <color name="fondo_pantalla">#FFFFFF</color>
+    <color name="fondo_tarjeta">#D7B0B0</color>
+    <color name="texto_principal">#000000</color>
+
+    <color name="texto_secundario">#E50012</color>
+
+
+
 
 </resources>
+

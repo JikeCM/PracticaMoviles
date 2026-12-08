@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores de marca (tonos más suaves/pastel para evitar fatiga visual) -->
+    <color name="primary">#FD0000</color>
+
+    <!-- Colores de la interfaz (Modo Oscuro) -->
+    <color name="fondo_pantalla">#474646</color>
+    <color name="fondo_tarjeta">#1E1E1E</color>
+    <color name="texto_principal">#E0E0E0</color>
+    <color name="texto_secundario">#A0A0A0</color>
+</resources>

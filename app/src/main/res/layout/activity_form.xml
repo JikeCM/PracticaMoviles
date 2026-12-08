@@ -39,7 +39,9 @@
             <Spinner
                 android:id="@+id/spinnerGrado"
                 android:layout_width="match_parent"
-                android:layout_height="60dp" />
+                android:layout_height="60dp"
+                android:entries="@array/grados" />
+
 
             <TextView
                 android:id="@+id/tvEscala"
@@ -87,7 +89,8 @@
                     android:layout_width="0dp"
                     android:layout_height="match_parent"
                     android:layout_weight="1"
-                    android:backgroundTint="#BF2525"
+                    android:backgroundTint="@color/primary"
+                    android:textColor="@color/texto_principal"
                     android:text="@string/btnGuardar" />
 
                 <Button
@@ -95,7 +98,8 @@
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:backgroundTint="#BF2424"
+                    android:backgroundTint="@color/primary"
+                    android:textColor="@color/texto_principal"
                     android:text="@string/btnCancelar" />
 
             </LinearLayout>

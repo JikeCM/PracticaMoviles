@@ -24,10 +24,12 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_margin="16dp"
-        android:backgroundTint="@color/red"
+        android:backgroundTint="@color/primary"
+        android:textColor="@color/texto_principal"
         android:contentDescription="@string/btn_añdir"
         app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+        app:layout_constraintEnd_toEndOf="parent"
+        android:text="+" />
     <TextView
         android:id="@+id/txVacio"
         android:layout_width="wrap_content"
