@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">APPTEST</string>
+    <string name="app_name">Gunpla collector</string>
     <string name="btnGuardar">Save</string>
     <string name="btnCancelar">Cancel</string>
     <string name="edModelo">Model</string>
