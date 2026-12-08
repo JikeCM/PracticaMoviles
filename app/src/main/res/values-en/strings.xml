@@ -27,6 +27,5 @@
     <string name="armado">Armed</string>
     <string name="no_armado">No armed</string>
     <string name="btn_volver">Return</string>
-    <string name="error_obligatorio">Required field</string>
 
 </resources>
