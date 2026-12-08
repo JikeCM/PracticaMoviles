@@ -34,11 +34,11 @@ La aplicación gestiona los 6 datos requeridos para cada modelo de la colección
 | Dato | Tipo Kotlin | Componente en Formulario | Descripción |
 | :--- | :--- | :--- | :--- |
 | `id` | `Int` | *Automático (Invisible)* | Identificador único de la maqueta generado por la app. |
-| `nombre` | `String` | `EditText` *(Obligatorio)* | Nombre del modelo (ej. "Gundam Aerial"). |
+| `modelo` | `String` | `EditText` *(Obligatorio)* | Nombre del modelo (ej. "Gundam Aerial"). |
 | `serie` | `String` | `EditText` *(Obligatorio)* | Serie de origen (ej. "The Witch from Mercury"). |
 | `grado` | `String` | `Spinner` | Grado de detalle (HG, RG, MG, FM, PG). |
 | `escala` | `String` | `RadioGroup` | Escala del kit (1/144, 1/100, 1/60). |
-| `montado` | `Boolean` | `CheckBox` | Estado de montaje (`true` / `false`). |
+| `armado` | `Boolean` | `CheckBox` | Estado de montaje (`true` / `false`). |
 
 ### Arquitectura y Clases Principales
 * **`Gunpla`** (*Data class*): Modelo de datos con los 6 campos del elemento.
