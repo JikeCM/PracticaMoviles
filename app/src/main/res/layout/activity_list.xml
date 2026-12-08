@@ -39,8 +39,10 @@
         android:layout_marginBottom="32dp"
         android:backgroundTint="@color/primary"
         android:contentDescription="@string/btn_añdir"
-        android:text="+"
-        android:textColor="@color/texto_principal"
+        android:src="@drawable/icono_"
+        app:fabCustomSize="64dp"
+        app:maxImageSize="40dp"
+        app:tint="@null"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
 
