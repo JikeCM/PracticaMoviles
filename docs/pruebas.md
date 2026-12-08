@@ -30,7 +30,7 @@
 | **Rotación con diálogo abierto** | Abrir el diálogo de confirmación de borrado y girar la pantalla. | El `AlertDialog` permanece visible y operativo. | ![Captura Diálogo](desplegable.jfif) |
 | **Modo Oscuro** | Activar el tema oscuro del sistema Android. | Aplica la paleta de `values-night` garantizando contraste. | ![Captura Modo Oscuro](detalles.jfif) |
 | **Idioma Inglés** | Cambiar el idioma del dispositivo a inglés. | Carga las cadenas traducidas desde `values-en/strings.xml`. | ![Captura Inglés](lista.png) |
-| **Letra Grande** | Aumentar el tamaño de fuente del sistema al máximo. | Los textos se reescalan (en `sp`) sin solaparse ni cortarse. | *(Prueba realizada, sin captura específica en el repo)* |
+| **Letra Grande** | Aumentar el tamaño de fuente del sistema al máximo. | Los textos se reescalan (en `sp`) sin solaparse ni cortarse. | ![Captura Inglés](fuente.jfif) |
 | **Cierre de proceso** | Minimizar la app y forzar su cierre en segundo plano. | La app reinicia limpiamente sin cierres inesperados. | *(Prueba realizada, sin captura específica en el repo)* |
 
 ---
