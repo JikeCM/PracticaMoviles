@@ -90,9 +90,9 @@ La aplicación gestiona los 6 datos requeridos para cada modelo de la colección
 ---
 
 ## Integrantes del Grupo
-* **Integrante 1:** [Nombre y Apellidos]
-* **Integrante 2:** [Nombre y Apellidos]
-* **Integrante 3:** [Nombre y Apellidos]
+* **Integrante 1:** Carlos Hurtado
+* **Integrante 2:** Jiakai Zhu
+* **Integrante 3:** Claudia Carretero
 
 
 
