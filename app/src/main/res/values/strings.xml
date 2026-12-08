@@ -1,3 +1,36 @@
 <resources>
-    <string name="app_name">PracticaGundam</string>
+    <string name="app_name">APPTEST</string>
+    <string name="btnGuardar">Guardar</string>
+    <string name="btnCancelar">Cancelar</string>
+    <string name="edModelo">Modelo</string>
+    <string name="ftEscala">Escala</string>
+    <string name="tvGrado">Grado</string>
+    <string name="btn_Borrar">Borrar</string>
+    <string name="btn_Borrar_Todos">Borrar todos</string>
+    <string name="btn_Acerca_de">Acerca de</string>
+    <string name="btn_añadir_gunpla">añadir</string>
+    <string name="btn_confirmar_borrar_todos">¿Seguro que quieres borrar todos?</string>
+    <string name="btn_confirmar_borrar">¿Seguro que quieres borralo?</string>
+    <string name="gunplas_borrados">Gunplas borrados</string>
+    <string name="btn_Aceptar">Aceptar</string>
+    <string name="btn_Acerca_de_Coleccion">Colección de Gunpla v1.0</string>
+    <string name="lista_vacia">No hay Gunplas en la lista</string>
+    <string name="tv_Gunpla_Borrado">Gunpla borrado</string>
+    <string name="btnBorrar">Borrar</string>
+    <string name="btn_añdir">+</string>
+    <string name="checkArmado">Le tengo armado</string>
+    <string name="htModelo">Modelo</string>
+    <string name="htSerie">Serie</string>
+    <string name="tvEscala">Escala</string>
+    <string name="escala_formato">Escala: 1/%1$d</string>
+    <string name="armado">Armado</string>
+    <string name="no_armado">Sin armar</string>
+    <string-array name="grados">
+        <item>HG</item>
+        <item>RG</item>
+        <item>MG</item>
+        <item>PG</item>
+        <item>FM</item>
+    </string-array>
+
 </resources>
