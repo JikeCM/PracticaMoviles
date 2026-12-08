@@ -68,7 +68,7 @@ La aplicación gestiona los 6 datos requeridos para cada modelo de la colección
 
 ### Documentación
 - [Guía de programación en ramas](docs/GuiaRamas.md)
-- [Guía de programación en ramas](docs/pruebas.md)
+- [Documentación del proyecto](docs/pruebas.md)
 
 
 
